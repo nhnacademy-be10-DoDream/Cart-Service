@@ -18,7 +18,7 @@ public class GuestIdUtil {
 		String guestId = UUID.randomUUID().toString();
 		Cookie newCookie = new Cookie("guestId", guestId);
 		newCookie.setPath("/");
-		newCookie.setMaxAge(60 * 60 * 24 * 30); // 30일
+		newCookie.setMaxAge(60 * 60 * 24 * 30);
 		response.addCookie(newCookie);
 		return guestId;
 	}
